@@ -14,7 +14,7 @@ UI/UX design deliverables and Figma files created for the **Datheon UI/UX Intern
 
 * **Task 1: Fintech Mobile Wallet App Redesign**
   * **Status:** Upcoming — will apply the saved color tokens, text styles, Auto Layout rules, and `Button` / `Text Input` component variants to mobile wallet screens.
-  * **Figma Link:** *Pending*
+  * **Figma Link:** https://www.figma.com/design/xlkortZD58ymOuBTyraILr/Task-01-Fintech-Wallet-App?node-id=8-72&t=jLcn0T0qSMcGX1VR-1
 
 ## Tools Used
 * **Figma** (Component sets, variants, Auto Layout, color & typography styles)
